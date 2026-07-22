@@ -1,4 +1,4 @@
-# 💫 About Me:
+# 📌 About Me:
 Interested in programming, AI, ethics, and computer systems, with a focus on continuous learning, education, and research.
 
 
